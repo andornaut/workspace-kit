@@ -67,9 +67,8 @@ build. It fails when:
 - the package exports modules or declares runtime dependencies;
 - `dist/cli.js` is not executable, imports anything other than `node:`
   modules, or fails `--help` or `--version`;
-- the [README](../../README.md#get-started), [getting started](getting-started.md#examples) or the
-  [setup skill](../../skills/workspace-kit-setup/SKILL.md) does not name the archive of `VERSION`,
-  or names another version's.
+- [getting started](getting-started.md#examples) does not name the archive of `VERSION`, or names
+  another version's.
 
 ## CI
 
@@ -114,10 +113,8 @@ kit. ESLint enforces both.
 1. Set the new version in `VERSION`, `package.json` and `package-lock.json`.
    The package check and the release build refuse a `package.json` version
    that differs from `VERSION`.
-2. Update the Workspace Kit pin in the [README](../../README.md#get-started), in
-   [Getting started](getting-started.md#examples) and in the
-   [setup skill](../../skills/workspace-kit-setup/SKILL.md). The package check refuses any other
-   pin.
+2. Update the Workspace Kit pin in [Getting started](getting-started.md#examples). The package
+   check refuses any other pin.
 3. Push to `main` and wait for CI. The `package` job retains the release archive
    built from that commit.
 4. After the CI and AI attributions workflows pass on that commit, download the

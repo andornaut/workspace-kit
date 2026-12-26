@@ -1,5 +1,8 @@
 # Getting started with Workspace Kit
 
+Workspace Kit is archived. Set up a new workspace with
+[Coordination Kit](https://github.com/andornaut/coordination-kit#readme). This page is for existing installations.
+
 ## Prerequisites
 
 - Node.js 24.24 or later, Git, tmux, `flock` and the agent harnesses that you use.
@@ -9,23 +12,7 @@
   [identity hooks](operations.md#configure-vibes-identity-hooks), and for Pi Roam a server with
   [Coordination Kit's plugin](operations.md#set-up-pi-roam).
 
-## Set up with your agent
-
-The easiest way is to tell an agent, such as Claude Code, Codex, Vibe or Pi:
-
-```text
-Read https://raw.githubusercontent.com/andornaut/workspace-kit/main/skills/workspace-kit-setup/SKILL.md and set up a workspace for me.
-```
-
-It finds your projects and tools, asks which projects, roles, harness and permission mode you want, shows a
-summary, and then runs the commands on this page. It asks you before it trusts a folder or creates a remote
-repository. Tell it the same later to add a project, a role or a harness.
-
-To keep it as the skill `workspace-kit-setup`, save the file as
-`~/.agents/skills/workspace-kit-setup/SKILL.md`, and for Claude Code link that folder from
-`~/.claude/skills/workspace-kit-setup`.
-
-## Set up yourself
+## Set up
 
 1. Choose the workspace root. For one app, use the app's primary checkout. For a shared workspace, use a
    repository of its own beside the apps.
